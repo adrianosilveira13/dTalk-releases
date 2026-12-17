@@ -1,5 +1,14 @@
 # Moxim for Windows changelog
 
+## [1.8.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.8.0) · 2026-12-17
+
+- Open the arrow beside the microphone to choose an input device and voice profile, adjust the volume and watch the live input meter. Opening the menu leaves a muted microphone off.
+- Use the headphones arrow to choose an output device and change playback volume. Relative playback levels for voice, game audio and individual participants stay the same.
+- Input and output each start at **100%** and range from **0% to 200%**. Double-click either slider to return it to 100%. Each server remembers your choices.
+- The arrows are available in the call controls and the profile bar. A click on the microphone or headphones still mutes or deafens the call. Select **Configurações de voz** in either menu to open the corresponding settings.
+
+[Source changes](https://github.com/adrianosilveira13/dTalk/compare/5dc4d35c01432b89334525218119f9f8856bcb72...7fb62182ca35e7bae8bcaeef49e038a594bfc51d) · [Quick audio controls](https://github.com/adrianosilveira13/dTalk/blob/7fb62182ca35e7bae8bcaeef49e038a594bfc51d/docs/windows.md#quick-audio-controls) · [Update behavior](https://github.com/adrianosilveira13/dTalk/blob/7fb62182ca35e7bae8bcaeef49e038a594bfc51d/docs/updates.md)
+
 ## [1.7.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.7.0) · 2026-12-17
 
 - The compact sidebar shows server initials, unread messages and the active call. Hover to see a name and short ID. Right-click for server options.

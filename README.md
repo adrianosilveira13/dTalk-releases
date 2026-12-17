@@ -10,11 +10,20 @@ This repository is the distribution channel for **Moxim**, the Windows reference
 2. Verify the installer. Close Moxim or Fluxo and its guide, then run the installer. Existing Fluxo users can [upgrade in place](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#upgrading-from-fluxo) on the same Windows account.
 3. Open Moxim. Starting in 1.4.2, the official installation checks GitHub automatically on startup and every six hours when idle. Verified updates install when you exit. A restart requires an explicit request. Change **Atualizações automáticas** under **Início → Atualizações** (Home → Updates).
 
-**Upgrading to 1.7.0.** For a manual check, open **Início → Atualizações → Verificar e baixar**. Once the download finishes, close the local guide. On 1.6.0, **Reiniciar e atualizar** ends the call and broadcast, installs the update and reopens Moxim. If you are on 1.4.0, 1.4.2 or 1.5.0, leave the call first for an immediate restart. To keep talking, choose **Atualizar ao sair** and exit normally when you are ready.
+**Upgrading to 1.8.0.** For a manual check, open **Início → Atualizações → Verificar e baixar**. Once the download finishes, close the local guide. On 1.6.0 and 1.7.0, **Reiniciar e atualizar** ends the call and broadcast, installs the update and reopens Moxim. If you are on 1.4.0, 1.4.2 or 1.5.0, leave the call first for an immediate restart. To keep talking, choose **Atualizar ao sair** and exit normally when you are ready.
 
 The first installation and upgrades from earlier builds without the public key require a manual download. The application checks the signed `windows-x64.json` manifest itself. The ZIP that starts with `FFmpeg-` contains the corresponding FFmpeg sources and build instructions. You only need the installer to run Moxim.
 
 GitHub's automatic source archives contain this distribution repository. The [dTalk source repository](https://github.com/adrianosilveira13/dTalk) contains the protocol, libraries, examples and reference client together. Each release links to the exact revision used for that installer.
+
+## Quick audio controls
+
+Use the [arrows beside the microphone and headphones](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#quick-audio-controls) in the call controls or the profile bar. Right-clicking either icon opens its menu too.
+
+- **Microphone** — Select an input device, switch voice profiles and check the level while speaking.
+- **Headphones** — Choose a playback device and adjust the combined volume of voices and game audio.
+
+Each slider starts at 100% and ranges from 0% to 200%. Double-click to reset it. Select **Configurações de voz** to open more options. Clicking the microphone or headphones icon still toggles mute or deafen.
 
 ## Navigate and set up voice
 
