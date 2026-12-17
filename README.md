@@ -2,13 +2,15 @@
 
 This repository is the distribution channel for **Moxim**, the Windows reference client for [dTalk](https://github.com/adrianosilveira13/dTalk), an experimental peer-to-peer protocol for voice, chat and live screen sharing.
 
-**[Download the latest release](https://github.com/adrianosilveira13/dTalk-releases/releases/latest)** · [Build from source](https://github.com/adrianosilveira13/dTalk#build-the-windows-client) · [Report an issue](https://github.com/adrianosilveira13/dTalk/issues)
+**[Download the latest release](https://github.com/adrianosilveira13/dTalk-releases/releases/latest)** · [Changelog](CHANGELOG.md) · [Build from source](https://github.com/adrianosilveira13/dTalk#build-the-windows-client) · [Report an issue](https://github.com/adrianosilveira13/dTalk/issues)
 
 ## Install Moxim
 
 1. Open the latest release. Under **Assets**, choose `Moxim-Setup-X.Y.Z-x64.exe` for Windows 11 x64. The application and guide are in Brazilian Portuguese. An [English walkthrough](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md) is available.
 2. Verify the installer. Close Moxim or Fluxo and its guide, then run the installer. Existing Fluxo users can [upgrade in place](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#upgrading-from-fluxo) on the same Windows account.
-3. Choose **Ativar atualizações** to check automatically, or **Verificar manualmente** to check on demand. You can change this under **Início → Atualizações**. Automatic mode installs a verified update when you exit. A restart requires an explicit request.
+3. Open Moxim. Starting in 1.4.2, the official installation checks GitHub automatically on startup and every six hours when idle. Verified updates install when you exit. A restart requires an explicit request. Change **Atualizações automáticas** under **Início → Atualizações** (Home → Updates).
+
+**Upgrading from 1.4.0.** Open Moxim with automatic updates enabled, let the update finish downloading, then close and reopen the app. If you previously chose manual checks, use **Início → Atualizações → Verificar e baixar** and select **Reiniciar e atualizar**. Close the local guide before installing. The new version keeps your saved preference.
 
 The first installation and upgrades from earlier builds without the public key require a manual download. The application checks the signed `windows-x64.json` manifest itself. The ZIP that starts with `FFmpeg-` contains the corresponding FFmpeg sources and build instructions. You only need the installer to run Moxim.
 
