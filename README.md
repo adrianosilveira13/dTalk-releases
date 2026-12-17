@@ -10,11 +10,17 @@ This repository is the distribution channel for **Moxim**, the Windows reference
 2. Verify the installer. Close Moxim or Fluxo and its guide, then run the installer. Existing Fluxo users can [upgrade in place](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#upgrading-from-fluxo) on the same Windows account.
 3. Open Moxim. Starting in 1.4.2, the official installation checks GitHub automatically on startup and every six hours when idle. Verified updates install when you exit. A restart requires an explicit request. Change **Atualizações automáticas** under **Início → Atualizações** (Home → Updates).
 
-**Upgrading from 1.4.0.** Open Moxim with automatic updates enabled, let the update finish downloading, then close and reopen the app. If you previously chose manual checks, use **Início → Atualizações → Verificar e baixar** and select **Reiniciar e atualizar**. Close the local guide before installing. The new version keeps your saved preference.
+**Upgrading from 1.4.0 or 1.4.2.** Open Moxim with automatic updates enabled, let the update finish downloading, then close and reopen the app. If you previously chose manual checks, use **Início → Atualizações → Verificar e baixar** and select **Reiniciar e atualizar**. Close the local guide before installing. The new version keeps your saved preference.
 
 The first installation and upgrades from earlier builds without the public key require a manual download. The application checks the signed `windows-x64.json` manifest itself. The ZIP that starts with `FFmpeg-` contains the corresponding FFmpeg sources and build instructions. You only need the installer to run Moxim.
 
 GitHub's automatic source archives contain this distribution repository. The [dTalk source repository](https://github.com/adrianosilveira13/dTalk) contains the protocol, libraries, examples and reference client together. Each release links to the exact revision used for that installer.
+
+## Try microphone noise isolation
+
+In Moxim 1.5.0, open the sliders button next to hang up and toggle **Isolamento de ruídos**. To compare your voice privately, mute the microphone, keep sound on and open **Configurações → Áudio → Microfone**. Choose **Testar**, speak, then choose **Concluir → Ouvir**. Toggle isolation during playback. The [microphone guide](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#microphone-noise-isolation) explains how to save a default or a server preference.
+
+The installer includes the model. Processing runs on your PC. Other voices, including TV dialogue, can still be audible.
 
 ## Verify a download
 

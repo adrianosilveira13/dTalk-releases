@@ -1,5 +1,14 @@
 # Moxim for Windows changelog
 
+## [1.5.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.5.0) · 2026-12-17
+
+- Microphone noise isolation is on by default. It reduces fan, wind, keyboard and mouse noise before voice transmission. The microphone still starts muted.
+- Switch isolation on or off while talking. The change takes effect without rejoining the call. Choose an app default or save a different setting for a server.
+- Record up to eight seconds in memory, watch the input meter and compare the same phrase with and without isolation. The sample stays on the PC and is cleared when you discard it or leave the tab.
+- RNNoise starts immediately while the bundled low-latency DeepFilterNet3 model loads in the background. The lighter filter takes over when processing is too slow. Game audio and incoming voices stay separate.
+
+[Source changes](https://github.com/adrianosilveira13/dTalk/compare/94f4558f0f3f39a6389badcb8a8a47f5acabcaaf...4fe0b213530ee1f3c4e29547ddae9a8627fca93b) · [Microphone controls](https://github.com/adrianosilveira13/dTalk/blob/4fe0b213530ee1f3c4e29547ddae9a8627fca93b/docs/windows.md#microphone-noise-isolation)
+
 ## [1.4.2](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.4.2) · 2026-12-17
 
 - New Windows installations open directly on the home screen with automatic updates enabled. The first-run question is gone.
