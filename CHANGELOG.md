@@ -1,5 +1,14 @@
 # Moxim for Windows changelog
 
+## [1.6.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.6.0) · 2026-12-17
+
+- Open **Configurações** and search the six sections with **Ctrl + F**. Search works with or without Portuguese accents, even at the minimum window size.
+- Adjust the microphone, isolation, output and voice or game volume during a call. Change broadcast quality, encoder and cursor visibility while sharing. Video can pause briefly while the encoder restarts. Voice stays connected.
+- Edits save automatically. Set defaults at **Início** and customize them per server. **Usar padrão do Moxim** restores just the open media section. Switching the microphone preserves mute.
+- Starting with this client, **Reiniciar e atualizar** ends the current call and broadcast, installs the verified update and reopens Moxim. Downloading, postponing or choosing **Atualizar ao sair** leaves the call running.
+
+[Source changes](https://github.com/adrianosilveira13/dTalk/compare/4fe0b213530ee1f3c4e29547ddae9a8627fca93b...6b22c29879184ad1c2e24809f290b4fb319d5f16) · [Settings](https://github.com/adrianosilveira13/dTalk/blob/6b22c29879184ad1c2e24809f290b4fb319d5f16/docs/windows.md#settings) · [Update behavior](https://github.com/adrianosilveira13/dTalk/blob/6b22c29879184ad1c2e24809f290b4fb319d5f16/docs/updates.md)
+
 ## [1.5.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.5.0) · 2026-12-17
 
 - Microphone noise isolation is on by default. It reduces fan, wind, keyboard and mouse noise before voice transmission. The microphone still starts muted.

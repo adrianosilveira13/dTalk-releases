@@ -10,15 +10,19 @@ This repository is the distribution channel for **Moxim**, the Windows reference
 2. Verify the installer. Close Moxim or Fluxo and its guide, then run the installer. Existing Fluxo users can [upgrade in place](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#upgrading-from-fluxo) on the same Windows account.
 3. Open Moxim. Starting in 1.4.2, the official installation checks GitHub automatically on startup and every six hours when idle. Verified updates install when you exit. A restart requires an explicit request. Change **Atualizações automáticas** under **Início → Atualizações** (Home → Updates).
 
-**Upgrading from 1.4.0 or 1.4.2.** Open Moxim with automatic updates enabled, let the update finish downloading, then close and reopen the app. If you previously chose manual checks, use **Início → Atualizações → Verificar e baixar** and select **Reiniciar e atualizar**. Close the local guide before installing. The new version keeps your saved preference.
+**Upgrading from 1.4.0, 1.4.2 or 1.5.0.** Let the automatic download finish, close the local guide, then close and reopen the app. For manual checks, use **Início → Atualizações → Verificar e baixar** and choose **Atualizar ao sair** to keep talking. For an immediate restart on these older clients, leave the call first. Once you have 1.6.0, **Reiniciar e atualizar** can end the call and broadcast for you, install the update and reopen Moxim.
 
 The first installation and upgrades from earlier builds without the public key require a manual download. The application checks the signed `windows-x64.json` manifest itself. The ZIP that starts with `FFmpeg-` contains the corresponding FFmpeg sources and build instructions. You only need the installer to run Moxim.
 
 GitHub's automatic source archives contain this distribution repository. The [dTalk source repository](https://github.com/adrianosilveira13/dTalk) contains the protocol, libraries, examples and reference client together. Each release links to the exact revision used for that installer.
 
+## Find a setting
+
+Open **Configurações** with the gear next to your name. Press **Ctrl + F** and try **ruido**, **volume do jogo** or **60 fps**. Settings save automatically. Set defaults from **Início** or adjust the current server during a call. See [the settings panel](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#settings) for details.
+
 ## Try microphone noise isolation
 
-In Moxim 1.5.0, open the sliders button next to hang up and toggle **Isolamento de ruídos**. To compare your voice privately, mute the microphone, keep sound on and open **Configurações → Áudio → Microfone**. Choose **Testar**, speak, then choose **Concluir → Ouvir**. Toggle isolation during playback. The [microphone guide](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#microphone-noise-isolation) explains how to save a default or a server preference.
+During a call, use the sliders button next to hang up and toggle **Isolamento de ruídos**. To compare your voice privately, mute the microphone, keep sound on and open **Configurações → Microfone**. Choose **Testar**, speak, then choose **Concluir → Ouvir**. Toggle isolation during playback. The [microphone guide](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#microphone-noise-isolation) explains how to save a default or a server preference.
 
 The installer includes the model. Processing runs on your PC. Other voices, including TV dialogue, can still be audible.
 
