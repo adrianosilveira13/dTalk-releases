@@ -2,15 +2,17 @@
 
 This repository is the distribution channel for **Moxim**, the Windows reference client for [dTalk](https://github.com/adrianosilveira13/dTalk), an experimental peer-to-peer protocol for voice, chat and live screen sharing.
 
-**[Browse releases](https://github.com/adrianosilveira13/dTalk-releases/releases)** · [Build from source](https://github.com/adrianosilveira13/dTalk#build-the-windows-client) · [Report an issue](https://github.com/adrianosilveira13/dTalk/issues)
+**[Download the latest release](https://github.com/adrianosilveira13/dTalk-releases/releases/latest)** · [Build from source](https://github.com/adrianosilveira13/dTalk#build-the-windows-client) · [Report an issue](https://github.com/adrianosilveira13/dTalk/issues)
 
-**No Moxim installer has been published yet.** The [source repository](https://github.com/adrianosilveira13/dTalk) contains the protocol, libraries, examples and reference client together.
+## Install Moxim
 
-## Choose a download
+1. Open the latest release. Under **Assets**, choose `Moxim-Setup-X.Y.Z-x64.exe` for Windows 11 x64. The application and guide are in Brazilian Portuguese. An [English walkthrough](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md) is available.
+2. Verify the installer. Close Moxim or Fluxo and its guide, then run the installer. Existing Fluxo users can [upgrade in place](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#upgrading-from-fluxo) on the same Windows account.
+3. Choose **Ativar atualizações** to check automatically, or **Verificar manualmente** to check on demand. You can change this under **Início → Atualizações**. Automatic mode installs a verified update when you exit. A restart requires an explicit request.
 
-When a build is available, open its release and select `Moxim-Setup-X.Y.Z-x64.exe` under **Assets**. If you used Fluxo, read [the upgrade instructions](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#upgrading-from-fluxo) first. The source archives that GitHub adds automatically contain this distribution repository. The implementation, build instructions and third-party notices live in [the source repository](https://github.com/adrianosilveira13/dTalk).
+The first installation and upgrades from earlier builds without the public key require a manual download. The application checks the signed `windows-x64.json` manifest itself. The ZIP that starts with `FFmpeg-` contains the corresponding FFmpeg sources and build instructions. You only need the installer to run Moxim.
 
-Read the release notes for the supported systems, exact source revision and upgrade instructions. The first installation requires a trusted installer. Once installed, a build with a configured key lets you enable automatic checks or check manually from **Início → Atualizações** (Home → Updates). Automatic mode installs verified downloads on exit. A restart requires an explicit request.
+GitHub's automatic source archives contain this distribution repository. The [dTalk source repository](https://github.com/adrianosilveira13/dTalk) contains the protocol, libraries, examples and reference client together. Each release links to the exact revision used for that installer.
 
 ## Verify a download
 
