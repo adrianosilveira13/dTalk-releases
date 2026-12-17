@@ -10,19 +10,22 @@ This repository is the distribution channel for **Moxim**, the Windows reference
 2. Verify the installer. Close Moxim or Fluxo and its guide, then run the installer. Existing Fluxo users can [upgrade in place](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#upgrading-from-fluxo) on the same Windows account.
 3. Open Moxim. Starting in 1.4.2, the official installation checks GitHub automatically on startup and every six hours when idle. Verified updates install when you exit. A restart requires an explicit request. Change **Atualizações automáticas** under **Início → Atualizações** (Home → Updates).
 
-**Upgrading from 1.4.0, 1.4.2 or 1.5.0.** Let the automatic download finish, close the local guide, then close and reopen the app. For manual checks, use **Início → Atualizações → Verificar e baixar** and choose **Atualizar ao sair** to keep talking. For an immediate restart on these older clients, leave the call first. Once you have 1.6.0, **Reiniciar e atualizar** can end the call and broadcast for you, install the update and reopen Moxim.
+**Upgrading to 1.7.0.** For a manual check, open **Início → Atualizações → Verificar e baixar**. Once the download finishes, close the local guide. On 1.6.0, **Reiniciar e atualizar** ends the call and broadcast, installs the update and reopens Moxim. If you are on 1.4.0, 1.4.2 or 1.5.0, leave the call first for an immediate restart. To keep talking, choose **Atualizar ao sair** and exit normally when you are ready.
 
 The first installation and upgrades from earlier builds without the public key require a manual download. The application checks the signed `windows-x64.json` manifest itself. The ZIP that starts with `FFmpeg-` contains the corresponding FFmpeg sources and build instructions. You only need the installer to run Moxim.
 
 GitHub's automatic source archives contain this distribution repository. The [dTalk source repository](https://github.com/adrianosilveira13/dTalk) contains the protocol, libraries, examples and reference client together. Each release links to the exact revision used for that installer.
 
-## Find a setting
+## Navigate and set up voice
 
-Open **Configurações** with the gear next to your name. Press **Ctrl + F** and try **ruido**, **volume do jogo** or **60 fps**. Settings save automatically. Set defaults from **Início** or adjust the current server during a call. See [the settings panel](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#settings) for details.
+Hover over a server to see its name or right-click for options. In a server, click the gear next to the headphones for **Configurações**. At **Início**, click your avatar to set defaults. Press **Ctrl + F** to [search settings](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#settings). Changes save automatically.
+
+- **Perfil de voz** — [Choose a voice profile](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#voice-profiles). **Voz focada** combines echo cancellation, noise isolation and automatic gain. **Entrada direta** bypasses processing. **Personalizado** lets you switch each effect independently.
+- **Atalhos → Apertar para falar** — Enable [push-to-talk](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#push-to-talk) and hold **F6** to speak. Choose another key or a side mouse button if your game uses F6.
 
 ## Try microphone noise isolation
 
-During a call, use the sliders button next to hang up and toggle **Isolamento de ruídos**. To compare your voice privately, mute the microphone, keep sound on and open **Configurações → Microfone**. Choose **Testar**, speak, then choose **Concluir → Ouvir**. Toggle isolation during playback. The [microphone guide](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#microphone-noise-isolation) explains how to save a default or a server preference.
+Mute the microphone and keep sound on. Open **Configurações → Microfone** and choose **Testar**. Speak for a few seconds, then choose **Concluir → Ouvir**. Toggle isolation during playback to [compare the same recording](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#microphone-noise-isolation).
 
 The installer includes the model. Processing runs on your PC. Other voices, including TV dialogue, can still be audible.
 

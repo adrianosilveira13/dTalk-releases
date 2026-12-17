@@ -1,5 +1,14 @@
 # Moxim for Windows changelog
 
+## [1.7.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.7.0) · 2026-12-17
+
+- The compact sidebar shows server initials, unread messages and the active call. Hover to see a name and short ID. Right-click for server options.
+- Open **Configurações** with the gear next to the headphones. You can change your microphone settings without leaving the call.
+- **Voz focada** combines echo cancellation, noise isolation and automatic gain by default. **Entrada direta** bypasses the three effects. **Personalizado** remembers your choices for each effect. Existing servers with isolation turned off start in **Entrada direta**.
+- Optional push-to-talk works while a game has focus. Hold **F6** to speak and release to mute. You can choose a different key or a side mouse button.
+
+[Source changes](https://github.com/adrianosilveira13/dTalk/compare/6b22c29879184ad1c2e24809f290b4fb319d5f16...5dc4d35c01432b89334525218119f9f8856bcb72) · [Voice profiles](https://github.com/adrianosilveira13/dTalk/blob/5dc4d35c01432b89334525218119f9f8856bcb72/docs/windows.md#voice-profiles) · [Push-to-talk](https://github.com/adrianosilveira13/dTalk/blob/5dc4d35c01432b89334525218119f9f8856bcb72/docs/windows.md#push-to-talk) · [Update behavior](https://github.com/adrianosilveira13/dTalk/blob/5dc4d35c01432b89334525218119f9f8856bcb72/docs/updates.md)
+
 ## [1.6.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.6.0) · 2026-12-17
 
 - Open **Configurações** and search the six sections with **Ctrl + F**. Search works with or without Portuguese accents, even at the minimum window size.
