@@ -1,5 +1,14 @@
 # Moxim for Windows changelog
 
+## [1.9.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.9.0) · 2026-12-17
+
+- When you join a voice channel, you hear your own entry sound. People already there hear a different sound. Only those who stay hear a departure.
+- Muting and unmuting play a sound only for you. Everyone in the call hears a broadcast start and end. Changing video quality during a broadcast leaves these alerts silent.
+- A new private message alerts only the recipient, even outside a call. Reopening a conversation, typing, editing a message or posting in a channel is silent.
+- Open **Configurações → Sons e avisos** to preview sounds and switch each one on or off. All eight start enabled at **50%** volume. The notification slider is independent of microphone, voice and game levels.
+
+[Source changes](https://github.com/adrianosilveira13/dTalk/compare/7fb62182ca35e7bae8bcaeef49e038a594bfc51d...d2d6a6f234e6381b3b22abd87635c79620bce342) · [Notification sounds](https://github.com/adrianosilveira13/dTalk/blob/d2d6a6f234e6381b3b22abd87635c79620bce342/docs/windows.md#notification-sounds) · [Update behavior](https://github.com/adrianosilveira13/dTalk/blob/d2d6a6f234e6381b3b22abd87635c79620bce342/docs/updates.md)
+
 ## [1.8.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.8.0) · 2026-12-17
 
 - Open the arrow beside the microphone to choose an input device and voice profile, adjust the volume and watch the live input meter. Opening the menu leaves a muted microphone off.
