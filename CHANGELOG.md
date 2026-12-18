@@ -1,5 +1,17 @@
 # Manga for Windows changelog
 
+## [1.16.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.16.0) · 2026-12-18
+
+- **Wind from one person.** Right-click their name under **Membros** and turn on **Reduzir vento**. Only their voice changes on your PC. The filter works with older senders and resets when the person disconnects.
+- **Wind at your microphone.** With **Isolamento de ruídos** on, Manga reduces low rumble during gusts before sending your voice. **Voz focada** includes this by default. Game audio stays unchanged.
+- **Share a profile photo.** Check **Compartilhar foto** under **Meu perfil** before choosing a PNG or JPEG. New profiles start with sharing enabled. Photos saved in 1.15.0 stay private until you turn it on. You can choose a different photo or keep it private in one server.
+- **Verified thumbnails.** Authorized members who share channel access can download a 128 × 128 PNG directly from its author. Manga checks the signature, server, revision and image digest. A newer change or removal takes precedence over an older image.
+- **Download settings.** Turn off **Baixar fotos de perfil automaticamente** under **Armazenamento e dados** to stop new downloads on this PC. Verified copies already in your cache can still appear while the author is offline.
+
+Manga 1.15.0 and 1.16.0 can use voice and text together. Both people need 1.16.0 or later to exchange profile photos. Earlier clients keep the standard avatar. A first download requires the author to be online. Chat messages still have no image attachments.
+
+[Source changes](https://github.com/adrianosilveira13/dTalk/compare/0f680fb454e067163c39f38c6da91c30cb11385d...2fec30f0f753c4244cada363187af6a60600d541) · [Profile photos](https://github.com/adrianosilveira13/dTalk/blob/2fec30f0f753c4244cada363187af6a60600d541/docs/windows.md#profile-photos) · [Wind reduction](https://github.com/adrianosilveira13/dTalk/blob/2fec30f0f753c4244cada363187af6a60600d541/docs/windows.md#wind-from-one-participant) · [Protocol](https://github.com/adrianosilveira13/dTalk/blob/2fec30f0f753c4244cada363187af6a60600d541/docs/protocol/sessions.md#optional-direct-profile-photos) · [Guia em português](https://github.com/adrianosilveira13/dTalk/blob/2fec30f0f753c4244cada363187af6a60600d541/docs/pt-BR/primeiros-servidores.md)
+
 ## [1.15.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.15.0) · 2026-12-18
 
 - **All server members.** The count under **Membros** includes offline members. A returning device keeps one entry. A channel invitation only reveals people with access to that channel. Speaker controls remain in voice channels.
