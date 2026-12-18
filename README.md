@@ -10,19 +10,35 @@
 2. [Verify the download](#verify-a-download). Quit Manga, Moxim or Fluxo and close the guide. From 1.12.0 onward, right-click the tray icon and choose **Sair do Manga**. Run the installer on the same Windows account to [upgrade in place](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#upgrading-from-moxim-or-fluxo). Keep the existing profile folder.
 3. Open **Manga** in the Start menu. The app and its guide are in Brazilian Portuguese. An [English walkthrough](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md) is available.
 
-To upgrade to **Manga 1.17.0**, open **Início → Atualizações → Verificar e baixar**. Once the download finishes, close the local guide. From version 1.6.0 onward, **Reiniciar e atualizar** ends your call and screen share, installs the update and opens Manga. On 1.4.0, 1.4.2 and 1.5.0, leave the call first for an immediate restart. Choose **Atualizar ao sair** to finish your call before installing.
+To upgrade to **Manga 1.18.0**, open **Início → Atualizações → Verificar e baixar**. Once the download finishes, close the local guide. From version 1.6.0 onward, **Reiniciar e atualizar** ends your call and screen share, installs the update and opens Manga. On 1.4.0, 1.4.2 and 1.5.0, leave the call first for an immediate restart. Choose **Atualizar ao sair** to finish your call before installing.
 
 Starting with 1.4.2, new installations check GitHub automatically at startup and every six hours when idle. Verified updates install when you exit. Change **Atualizações automáticas** under **Início → Atualizações**. Portable copies and builds without the public key require manual installation.
 
 The application verifies the signed `windows-x64.json` manifest. The ZIP beginning with `FFmpeg-` contains the corresponding FFmpeg sources and build instructions. GitHub's automatic archives contain the distribution repository. Each release links to the exact revision of the [client and protocol](https://github.com/adrianosilveira13/dTalk).
 
+## Add and preview sounds
+
+**Build a sound library with your server.** Join a voice channel and click the waveform next to screen sharing to open the **Soundboard**. Everyone can create categories and add sounds. Only the uploader can delete a sound, even when the server owner edits its name or icon.
+
+![Soundboard with twelve sounds and a one-minute recording paused at 23 seconds](https://raw.githubusercontent.com/adrianosilveira13/dTalk/1f2917a88a131660ff7bf085c348097f73914b93/docs/pt-BR/guide/soundboard.png)
+
+Use **+** beside the tabs to create a category. Select **Adicionar** for a WAV, MP3 or OGG (Vorbis or Opus) of up to one minute and 128 MiB. Choose an emoji or crop a photo for the tile.
+
+Click a tile to listen on this PC, click again to pause, and click once more to resume. Drag on the waveform to seek. Selecting a different tile cancels the previous sound, even during a pause. The next time you select it, playback starts at the beginning.
+
+The owner can allow members to edit names, categories and icons through the shield button. Editing someone else’s sound requires their client to be online to sign the change. The original uploader keeps sole deletion rights.
+
+The library requires Manga 1.18.0 or later on both devices and access to a common channel. A first download requires the uploader to be online. A verified local copy can play from the cache. Previews play only on your PC. We tested voice, chat and direct profile photos with 1.16.0 and 1.17.0.
+
+[Soundboard guide](https://github.com/adrianosilveira13/dTalk/blob/1f2917a88a131660ff7bf085c348097f73914b93/docs/windows.md#soundboard) · [Protocol extension](https://github.com/adrianosilveira13/dTalk/blob/1f2917a88a131660ff7bf085c348097f73914b93/docs/protocol/sessions.md#optional-soundboard)
+
 ## Join a voice call
 
-**Your microphone now turns on by default when you join a voice call.** Opening a server or reading chat alone does not start microphone capture. If you mute yourself and return to the same call, you stay muted.
+**Your microphone turns on by default when you join a voice call.** Opening a server or reading chat alone does not start microphone capture. If you mute yourself and return to the same call, you stay muted.
 
 Look for **Microfone ligado** in green or **Microfone silenciado** in red next to the participant count. Click the indicator or press **Ctrl + Shift + M** to toggle the microphone. Click **Entrada em 0%** to adjust a silent input.
 
-![Gameplay with the green microphone indicator beside the participant count](https://raw.githubusercontent.com/adrianosilveira13/dTalk/03c1d0f552e5ecb335ada5498a6b0c4b47b4af46/docs/pt-BR/guide/microfone-ligado.png)
+![Gameplay with the green microphone indicator beside the participant count](https://raw.githubusercontent.com/adrianosilveira13/dTalk/1f2917a88a131660ff7bf085c348097f73914b93/docs/pt-BR/guide/microfone-ligado.png)
 
 Push-to-talk, deafening and a private mic test still prevent automatic capture. If the input fails, Manga mutes the microphone and shows how to try again. Leaving and joining again or switching voice channels starts a new call.
 
@@ -38,9 +54,9 @@ An owner running 1.15.0 or later can tell you who was already offline when you j
 
 ## Send a private message
 
-Click a connected member under **Membros** to [open a private chat](https://github.com/adrianosilveira13/dTalk/blob/03c1d0f552e5ecb335ada5498a6b0c4b47b4af46/docs/windows.md#channels-and-members) while you stay in the call. Press **Ctrl + K** for an unread or recent conversation in this server and **Esc** to return to the channel. Right-click a name to view the profile or adjust that person's volume.
+Click a connected member under **Membros** to [open a private chat](https://github.com/adrianosilveira13/dTalk/blob/1f2917a88a131660ff7bf085c348097f73914b93/docs/windows.md#channels-and-members) while you stay in the call. Press **Ctrl + K** for an unread or recent conversation in this server and **Esc** to return to the channel. Right-click a name to view the profile or adjust that person's volume.
 
-![A private conversation with Caio, an unread message from Nina and an active voice call in Equipe Norte](https://raw.githubusercontent.com/adrianosilveira13/dTalk/03c1d0f552e5ecb335ada5498a6b0c4b47b4af46/docs/pt-BR/guide/conversa.png)
+![A private conversation with Caio, an unread message from Nina and an active voice call in Equipe Norte](https://raw.githubusercontent.com/adrianosilveira13/dTalk/1f2917a88a131660ff7bf085c348097f73914b93/docs/pt-BR/guide/conversa.png)
 
 Both people must be connected to the same server. Manga keeps private messages and drafts in memory and clears them when either person disconnects.
 
@@ -62,9 +78,9 @@ The row centers people and shared screens under the video. Use the arrows, mouse
 
 **Início → Testar conexão** shows [estimates of network quality](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#connection-check). At launch, Manga reads Windows network estimates locally. Eligible Internet-enabled profiles on unmetered connections can also test against [Cloudflare](https://github.com/cloudflare/speedtest). The provider sees your public IP. Each run uses up to 4 MiB of test data plus protocol overhead. The test sends no chat, screen or audio data. Turn off **Testar a internet ao abrir o Manga** to skip automatic Internet tests. Isolated servers use only the local check.
 
-Open **Configurações → Rede e contribuição → Repasse de vídeo** from Home or a server that allows forwarding. [Upload total do PC](https://github.com/adrianosilveira13/dTalk/blob/03c1d0f552e5ecb335ada5498a6b0c4b47b4af46/docs/windows.md#personal-network-settings) limits how fast your PC forwards other people's video across all servers. At the default **50%**, 40 Mbps of estimated available upload gives you a 20 Mbps ceiling. Manga can reduce or pause forwarding to protect the call and resume gradually as conditions improve.
+Open **Configurações → Rede e contribuição → Repasse de vídeo** from Home or a server that allows forwarding. [Upload total do PC](https://github.com/adrianosilveira13/dTalk/blob/1f2917a88a131660ff7bf085c348097f73914b93/docs/windows.md#personal-network-settings) limits how fast your PC forwards other people's video across all servers. At the default **50%**, 40 Mbps of estimated available upload gives you a 20 Mbps ceiling. Manga can reduce or pause forwarding to protect the call and resume gradually as conditions improve.
 
-![Video forwarding settings with separate controls for PC upload, server speed and session data](https://raw.githubusercontent.com/adrianosilveira13/dTalk/03c1d0f552e5ecb335ada5498a6b0c4b47b4af46/docs/pt-BR/guide/contribuicao.png)
+![Video forwarding settings with separate controls for PC upload, server speed and session data](https://raw.githubusercontent.com/adrianosilveira13/dTalk/1f2917a88a131660ff7bf085c348097f73914b93/docs/pt-BR/guide/contribuicao.png)
 
 **Cota por sessão** controls how much data you forward in one server during a session. New memberships start with **Sem limite** unless you saved a different default at Home. Existing quotas stay in effect. Choosing **Sem limite** on the quota row keeps the usage counter running and preserves both speed limits. Select **Seguir o PC** beside the Mbps field to remove the extra server speed limit.
 
@@ -74,27 +90,31 @@ Only the owner can use **Painel P2P**. Press **Ctrl + Shift + P** to open that p
 
 ## Choose a profile photo
 
-Open **Configurações → Meu perfil** and check **Compartilhar foto**. New profiles start with this switch on. A photo you saved with Manga 1.15.0 stays private until you turn it on. Choose **Adicionar foto** or **Trocar foto** and select a PNG or JPEG of up to 16 MiB and 25 megapixels. The original file stays on your PC.
+Open **Configurações → Meu perfil** and check **Compartilhar foto**. New profiles start with this switch on. A photo you saved with Manga 1.15.0 stays private until you turn it on. Choose **Adicionar foto** or **Trocar foto** and select a PNG or JPEG of up to 16 MiB and 25 megapixels.
 
-![Profile image, sharing switch, replacement and removal controls](https://raw.githubusercontent.com/adrianosilveira13/dTalk/03c1d0f552e5ecb335ada5498a6b0c4b47b4af46/docs/pt-BR/guide/configuracoes.png)
+Drag, zoom, rotate, mirror and adjust brightness or contrast. Check the square sound icon or the circular preview under **Meu perfil**. Choose **Aplicar recorte** to save the crop. Cancel to keep the previous image. The original file stays untouched.
+
+![Adjusting a profile picture with a circular preview](https://raw.githubusercontent.com/adrianosilveira13/dTalk/1f2917a88a131660ff7bf085c348097f73914b93/docs/pt-BR/guide/recorte-perfil.png)
+
+![Profile image, sharing switch, replacement and removal controls](https://raw.githubusercontent.com/adrianosilveira13/dTalk/1f2917a88a131660ff7bf085c348097f73914b93/docs/pt-BR/guide/configuracoes.png)
 
 A server follows your Home selection until you change the image or sharing switch in that server. Use the curved arrow to follow Home again. Disable sharing to keep your photo private or use the trash icon to remove it. Connected members return to your standard avatar. Offline members learn of the change from you or another authorized member with the signed update. They may have kept earlier copies.
 
-Authorized members with overlapping channel access receive a [verified 128 × 128 thumbnail](https://github.com/adrianosilveira13/dTalk/blob/03c1d0f552e5ecb335ada5498a6b0c4b47b4af46/docs/windows.md#profile-photos) directly from you. It can appear next to your name in calls, chat and private conversations.
+Authorized members with overlapping channel access receive a [verified 128 × 128 thumbnail](https://github.com/adrianosilveira13/dTalk/blob/1f2917a88a131660ff7bf085c348097f73914b93/docs/windows.md#profile-photos) directly from you. It can appear next to your name in calls, chat and private conversations.
 
 An authorized member can supply a verified thumbnail while its author is offline. Manga checks all three memberships, shared channel access, the original signature, the revision and the image digest. If no copy is available, the standard avatar appears until a source returns. Older revisions cannot replace a newer signed change or removal.
 
-Manga 1.16.0 and 1.17.0 can exchange voice, messages and direct profile photos. Both the helper and the recipient need 1.17.0 or later for cache exchange. Each person needs to update their own client for the new microphone default. Chat messages still have no image attachments.
+Direct photo transfer requires 1.16.0 or later. Both the helper and the recipient need 1.17.0 or later for cache exchange. Chat messages still have no image attachments.
 
 ## Manage storage
 
 Under **Armazenamento e dados**, **Baixar fotos de perfil** controls automatic downloads and **Compartilhar fotos em cache** controls whether this PC supplies copies to other authorized members of the same server. Both start enabled. **Meu perfil → Compartilhar foto** still controls your own picture.
 
-Open **Configurações → Armazenamento e dados → Cache**. Adjust the **256 MiB** limit and the **30 days** since last use. **Limpar cache → Confirmar limpeza** clears temporary copies while preserving the photos you chose, your identities, access and history. Manga can regenerate a thumbnail the next time it opens a profile.
+Open **Configurações → Armazenamento e dados → Cache**. Adjust the **256 MiB** limit and the **30 days** since last use. **Limpar cache → Confirmar limpeza** clears temporary copies while preserving your selected photos, sound uploads, identities, access and history. Manga can regenerate a thumbnail the next time it opens a profile.
 
-![Storage use, automatic profile photo downloads and cache sharing](https://raw.githubusercontent.com/adrianosilveira13/dTalk/03c1d0f552e5ecb335ada5498a6b0c4b47b4af46/docs/pt-BR/guide/cache.png)
+![Storage use, automatic profile photo downloads and cache sharing](https://raw.githubusercontent.com/adrianosilveira13/dTalk/1f2917a88a131660ff7bf085c348097f73914b93/docs/pt-BR/guide/cache.png)
 
-**Por servidor** shows image, sound and other file sizes per server. Each server has a [separate protected index](https://github.com/adrianosilveira13/dTalk/blob/03c1d0f552e5ecb335ada5498a6b0c4b47b4af46/docs/windows.md#storage-and-privacy). Multiple memberships can reference one encrypted object. The total counts each file once.
+**Por servidor** shows image, sound and other file sizes per server. Each server has a [separate protected index](https://github.com/adrianosilveira13/dTalk/blob/1f2917a88a131660ff7bf085c348097f73914b93/docs/windows.md#storage-and-privacy). Multiple memberships can reference one encrypted object. The total counts each file once.
 
 ## Move server data
 
@@ -124,9 +144,9 @@ Hover over a server to see its name or right-click for options. In a server, cli
 
 ## Reduce wind during a call
 
-If one person has wind hitting their microphone, right-click their name under **Membros** and enable [**Reduzir vento**](https://github.com/adrianosilveira13/dTalk/blob/03c1d0f552e5ecb335ada5498a6b0c4b47b4af46/docs/windows.md#wind-from-one-participant). The filter affects only their voice on your PC. It starts off and resets when that person disconnects. The sender can be on an older version.
+If one person has wind hitting their microphone, right-click their name under **Membros** and enable [**Reduzir vento**](https://github.com/adrianosilveira13/dTalk/blob/1f2917a88a131660ff7bf085c348097f73914b93/docs/windows.md#wind-from-one-participant). The filter affects only their voice on your PC. It starts off and resets when that person disconnects. The sender can be on an older version.
 
-![Local volume and wind reduction for one participant](https://raw.githubusercontent.com/adrianosilveira13/dTalk/03c1d0f552e5ecb335ada5498a6b0c4b47b4af46/docs/pt-BR/guide/vento.png)
+![Local volume and wind reduction for one participant](https://raw.githubusercontent.com/adrianosilveira13/dTalk/1f2917a88a131660ff7bf085c348097f73914b93/docs/pt-BR/guide/vento.png)
 
 If the noise comes from your microphone, turn on **Isolamento de ruídos**. **Voz focada** enables it by default. The filter adapts to low-frequency rumble during gusts. Moving the microphone out of the airflow can help if the sound is distorted.
 

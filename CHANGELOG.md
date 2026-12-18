@@ -1,5 +1,18 @@
 # Manga for Windows changelog
 
+## [1.18.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.18.0) · 2026-12-18
+
+**Build a sound library with your server.** Join a voice channel and click the waveform next to screen sharing to open the **Soundboard**. Everyone can create categories and add sounds. Only the uploader can delete a sound, even when the server owner edits its name or icon.
+
+- **Uploads.** Use **+** beside the tabs to create a category. Select **Adicionar** for a WAV, MP3 or OGG (Vorbis or Opus) of up to one minute and 128 MiB. Choose an emoji or crop a photo for the tile.
+- **Private playback.** Click a tile to listen on this PC, click again to pause, and click once more to resume. Drag on the waveform to seek. Selecting a different tile cancels the previous sound, even during a pause. The next time you select it, playback starts at the beginning.
+- **Ownership.** The owner can allow members to edit names, categories and icons through the shield button. Editing someone else’s sound requires their client to be online to sign the change. The original uploader keeps sole deletion rights.
+- **Photo editor.** Drag, zoom, rotate, mirror and adjust brightness or contrast. Check the square sound icon or the circular preview under **Meu perfil**. Choose **Aplicar recorte** to save the crop. Cancel to keep the previous image. The original file stays untouched.
+
+The library requires Manga 1.18.0 or later on both devices and access to a common channel. A first download requires the uploader to be online. A verified local copy can play from the cache. Previews play only on your PC. We tested voice, chat and direct profile photos with 1.16.0 and 1.17.0.
+
+[Source changes](https://github.com/adrianosilveira13/dTalk/compare/03c1d0f552e5ecb335ada5498a6b0c4b47b4af46...1f2917a88a131660ff7bf085c348097f73914b93) · [Soundboard](https://github.com/adrianosilveira13/dTalk/blob/1f2917a88a131660ff7bf085c348097f73914b93/docs/windows.md#soundboard) · [Profile photos](https://github.com/adrianosilveira13/dTalk/blob/1f2917a88a131660ff7bf085c348097f73914b93/docs/windows.md#profile-photos) · [Protocol](https://github.com/adrianosilveira13/dTalk/blob/1f2917a88a131660ff7bf085c348097f73914b93/docs/protocol/sessions.md#optional-soundboard) · [Test results in Portuguese](https://github.com/adrianosilveira13/dTalk/blob/1f2917a88a131660ff7bf085c348097f73914b93/docs/pt-BR/validacao.md)
+
 ## [1.17.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.17.0) · 2026-12-18
 
 **Your microphone now turns on by default when you join a voice call.** Opening a server or reading chat alone does not start microphone capture. If you mute yourself and return to the same call, you stay muted.
