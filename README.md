@@ -7,16 +7,24 @@
 ## Install Manga
 
 1. Under **Assets** in the latest release, choose `Manga-Setup-X.Y.Z-x64.exe`. Older versions of Moxim need the identical file under the `Moxim-Setup-` name. Download and run just one installer.
-2. [Verify the download](#verify-a-download). Close Manga, Moxim or Fluxo and the guide. Run the installer on the same Windows account to [upgrade in place](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#upgrading-from-moxim-or-fluxo). Keep the existing profile folder.
+2. [Verify the download](#verify-a-download). Quit Manga, Moxim or Fluxo and close the guide. From 1.12.0 onward, right-click the tray icon and choose **Sair do Manga**. Run the installer on the same Windows account to [upgrade in place](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#upgrading-from-moxim-or-fluxo). Keep the existing profile folder.
 3. Open **Manga** in the Start menu. The app and its guide are in Brazilian Portuguese. An [English walkthrough](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md) is available.
 
-To upgrade to **Manga 1.11.0**, open **Início → Atualizações → Verificar e baixar**. Once the download finishes, close the local guide. From version 1.6.0 onward, **Reiniciar e atualizar** ends your call and screen share, installs the update and opens Manga. On 1.4.0, 1.4.2 and 1.5.0, leave the call first for an immediate restart. Choose **Atualizar ao sair** to finish your call before installing.
+To upgrade to **Manga 1.12.0**, open **Início → Atualizações → Verificar e baixar**. Once the download finishes, close the local guide. From version 1.6.0 onward, **Reiniciar e atualizar** ends your call and screen share, installs the update and opens Manga. On 1.4.0, 1.4.2 and 1.5.0, leave the call first for an immediate restart. Choose **Atualizar ao sair** to finish your call before installing.
 
 Starting with 1.4.2, new installations check GitHub automatically at startup and every six hours when idle. Verified updates install when you exit. Change **Atualizações automáticas** under **Início → Atualizações**. Portable copies and builds without the public key require manual installation.
 
 The application verifies the signed `windows-x64.json` manifest. The ZIP beginning with `FFmpeg-` contains the corresponding FFmpeg sources and build instructions. GitHub's automatic archives contain the distribution repository. Each release links to the exact revision of the [client and protocol](https://github.com/adrianosilveira13/dTalk).
 
+## Leave Manga running
+
+**X** and **Alt + F4** put Manga in the Windows notification area. Calls and streams continue, and the microphone keeps its current state. Click the tray icon or launch Manga again to return. To exit completely and install a scheduled update, right-click the icon and choose **Sair do Manga**.
+
 ## Choose a screen
+
+Open **Transmitir tela** and compare the live previews. Search by app or title. The preview fills the card, and the stream shows the whole source. **Som do app** and **Som do PC** start on for new shares. Turn sound off before confirming if you want to share silently. Review the selected source, resolution, frame rate and **Uso de internet** in the footer.
+
+![Sharing gallery with four example windows and the video controls](https://raw.githubusercontent.com/adrianosilveira13/dTalk/main/docs/pt-BR/guide/qualidade.png)
 
 Several people can share at once. Update everyone to 1.10.0 or later for the full experience. Joining voice leaves all remote screens off. Choose **Assistir** on an **Ao vivo** card below the video to [watch a screen and hear its game audio](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#choose-a-screen). Select a different card to switch. You can share while watching another person.
 
@@ -25,6 +33,8 @@ The row centers people and shared screens under the video. Use the arrows, mouse
 ![Three participants under the landscape with chat open](https://raw.githubusercontent.com/adrianosilveira13/dTalk/main/docs/pt-BR/guide/participantes.png)
 
 ## Network settings
+
+**Início → Testar conexão** shows [estimates of network quality](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#connection-check). At launch, Manga reads Windows network estimates locally. Eligible Internet-enabled profiles on unmetered connections can also test against [Cloudflare](https://github.com/cloudflare/speedtest). The provider sees your public IP. Each run uses up to 4 MiB of test data plus protocol overhead. The test sends no chat, screen or audio data. Turn off **Testar a internet ao abrir o Manga** to skip automatic Internet tests. Isolated servers use only the local check.
 
 In a server, use **Configurações → Rede e contribuição** to change your [forwarding preferences](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#personal-network-settings) on this PC. On hybrid and community servers, **Enquanto assisto** forwards only the screen you are watching. New profiles start at 20 Mbps and 1 GiB per session. Your previous choices, including **Nunca**, stay in effect. Isolated servers never use volunteers. Local metrics are optional and disabled by default.
 

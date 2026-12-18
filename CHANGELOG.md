@@ -1,5 +1,16 @@
 # Manga for Windows changelog
 
+## [1.12.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.12.0) · 2026-12-18
+
+- **Live previews.** Open **Transmitir tela** to compare windows or monitors. Search by application or window title and check the icon and selection summary before you start. The preview fills its card with a centered crop. The stream includes the entire source.
+- **Sound starts on.** New window shares include app audio, which can include other windows of the same app. Monitor shares include PC sound and can reveal notifications. Turn off **Som do app** or **Som do PC** before sharing for silence. The microphone has its own control.
+- **Quality in plain language.** Choose resolution, frame rate and **Uso de internet** alongside the gallery. **Automático** can lower video quality when upload is limited. Hover over the other choices to compare their targets in Mbps.
+- **Smoother transitions.** Channels, members and room chat slide in and out. The gallery animates source changes and separates adjacent choices. Manga follows the Windows animation preference.
+- **Close to the tray.** **X** and **Alt + F4** hide the window. Your call, microphone state and screen share stay active. Click the tray icon or open Manga again to return. Right-click the icon and choose **Sair do Manga** to quit and apply a scheduled update.
+- **Connection check.** Open **Início → Testar conexão** to see estimates of download, upload, latency, jitter, packet loss and congestion. Missing readings appear as dashes. The results stay in memory and leave your sharing limits unchanged.
+
+[Source changes](https://github.com/adrianosilveira13/dTalk/compare/74b8129b2ed9045cf0bacf734d9c57c713c81803...271efb6adba3de3c41ca033e7c7ed85659ed6bc5) · [Sharing gallery](https://github.com/adrianosilveira13/dTalk/blob/271efb6adba3de3c41ca033e7c7ed85659ed6bc5/docs/windows.md#choose-a-screen) · [Connection check and privacy](https://github.com/adrianosilveira13/dTalk/blob/271efb6adba3de3c41ca033e7c7ed85659ed6bc5/docs/windows.md#connection-check) · [Update behavior](https://github.com/adrianosilveira13/dTalk/blob/271efb6adba3de3c41ca033e7c7ed85659ed6bc5/docs/updates.md)
+
 ## [1.11.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.11.0) · 2026-12-17
 
 - **Centered call cards.** Participants and shared screens stay centered under the video as you open or close chat. When the row fills up, use the arrows, mouse wheel, Home or End to reach the other cards.
