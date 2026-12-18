@@ -10,7 +10,7 @@
 2. [Verify the download](#verify-a-download). Close Manga, Moxim or Fluxo and the guide. Run the installer on the same Windows account to [upgrade in place](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#upgrading-from-moxim-or-fluxo). Keep the existing profile folder.
 3. Open **Manga** in the Start menu. The app and its guide are in Brazilian Portuguese. An [English walkthrough](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md) is available.
 
-**Upgrading from Moxim to 1.10.0.** Open **Início → Atualizações → Verificar e baixar**. Once the download finishes, close the local guide. On versions 1.6.0 through 1.9.0, **Reiniciar e atualizar** ends your call and screen share, installs the update and opens Manga. On 1.4.0, 1.4.2 and 1.5.0, leave the call first for an immediate restart. Choose **Atualizar ao sair** to finish your call before installing.
+To upgrade to **Manga 1.11.0**, open **Início → Atualizações → Verificar e baixar**. Once the download finishes, close the local guide. From version 1.6.0 onward, **Reiniciar e atualizar** ends your call and screen share, installs the update and opens Manga. On 1.4.0, 1.4.2 and 1.5.0, leave the call first for an immediate restart. Choose **Atualizar ao sair** to finish your call before installing.
 
 Starting with 1.4.2, new installations check GitHub automatically at startup and every six hours when idle. Verified updates install when you exit. Change **Atualizações automáticas** under **Início → Atualizações**. Portable copies and builds without the public key require manual installation.
 
@@ -20,9 +20,15 @@ The application verifies the signed `windows-x64.json` manifest. The ZIP beginni
 
 Several people can share at once. Update everyone to 1.10.0 or later for the full experience. Joining voice leaves all remote screens off. Choose **Assistir** on an **Ao vivo** card below the video to [watch a screen and hear its game audio](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#choose-a-screen). Select a different card to switch. You can share while watching another person.
 
-![Five people and two live screens in a call](https://raw.githubusercontent.com/adrianosilveira13/dTalk/main/docs/pt-BR/guide/telas.png)
+The row centers people and shared screens under the video. Use the arrows, mouse wheel, Home or End when the row fills up.
 
-Open **Painel P2P → Contribuição** to check forwarding. On hybrid and community servers, the default for profiles without a saved choice is **Enquanto assisto**. This forwards only the screen you choose while you watch. Existing settings, including **Nunca**, stay in effect. Isolated servers never use volunteers.
+![Three participants under the landscape with chat open](https://raw.githubusercontent.com/adrianosilveira13/dTalk/main/docs/pt-BR/guide/participantes.png)
+
+## Network settings
+
+In a server, use **Configurações → Rede e contribuição** to change your [forwarding preferences](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#personal-network-settings) on this PC. On hybrid and community servers, **Enquanto assisto** forwards only the screen you are watching. New profiles start at 20 Mbps and 1 GiB per session. Your previous choices, including **Nunca**, stay in effect. Isolated servers never use volunteers. Local metrics are optional and disabled by default.
+
+Only the owner can use **Painel P2P**. Press **Ctrl + Shift + P** to open that panel as the owner or **Minha rede** as a participant.
 
 ## Move server data
 

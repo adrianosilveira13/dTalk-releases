@@ -1,5 +1,15 @@
 # Manga for Windows changelog
 
+## [1.11.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.11.0) · 2026-12-17
+
+- **Centered call cards.** Participants and shared screens stay centered under the video as you open or close chat. When the row fills up, use the arrows, mouse wheel, Home or End to reach the other cards.
+- **New artwork.** A glowing mango in a starry sky now appears in the app, guide, installer and Windows icons. The new valley landscape appears on Home, in profiles and in calls.
+- **Server administration.** Only the server owner can open **Painel P2P**. Manga checks the device key, so changing a display name or avatar keeps the same permissions. **Ctrl + Shift + P** opens **Minha rede** for other participants.
+- **Personal controls.** Open **Configurações → Rede e contribuição** to reduce your upload limit, change your session quota or stop forwarding video. Changes take effect during the call. Home settings apply to new memberships.
+- **Local metrics.** Manga saves connection metrics only when you enable recording. You can review saved sessions, export a report or delete local records. Manga never sends reports to the owner automatically.
+
+[Source changes](https://github.com/adrianosilveira13/dTalk/compare/8fccfe4e75b2821c6587ef9b8803ccdb817a1237...74b8129b2ed9045cf0bacf734d9c57c713c81803) · [Network settings](https://github.com/adrianosilveira13/dTalk/blob/74b8129b2ed9045cf0bacf734d9c57c713c81803/docs/windows.md#personal-network-settings) · [Update behavior](https://github.com/adrianosilveira13/dTalk/blob/74b8129b2ed9045cf0bacf734d9c57c713c81803/docs/updates.md)
+
 ## [1.10.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.10.0) · 2026-12-17
 
 - **Moxim is now Manga.** Look for the mango icon on the taskbar, in the system tray and in the Start menu. The installer upgrades the existing application in place and reuses your profile, servers, invitations, history and settings.
