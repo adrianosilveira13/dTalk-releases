@@ -1,5 +1,20 @@
 # Manga for Windows changelog
 
+## [1.19.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.19.0) · 2026-12-18
+
+**Choose a different background for each voice channel.** Click the image icon beside **Convidar**. Pick a built-in scene, import a PNG, JPEG or WebP image, or select up to 12 slides. Your choices stay on this PC, separate for each server and channel.
+
+The image fills the call area. A translucent card keeps the participants and call controls together over a blurred part of the image. You can adjust the brightness, set the slide interval, pause the slideshow or change slides manually. Slides pause while you watch a shared screen.
+
+- The **Soundboard** opens just above the waveform button, including when the window is maximized. **Volume dos efeitos** controls all effects. **Este som** adjusts only the selected sound. Each slider runs from 0% to 200%. Double-click to reset it to 100%.
+- Right-click a name or avatar and turn on **Silenciar efeitos sonoros**. This mutes effects triggered by that person on your PC. You can still hear their voice and shared screen. You can change the setting even when they are offline.
+- Click a tile for a private preview. Choose **Tocar na chamada** to play it for others in the same voice channel. Each listener needs Manga 1.19.0 or later and a local copy of the sound. The server owner can manage playback permissions using the shield button.
+- Manga downloads the library when you connect. An authorized member can supply a verified copy while the uploader is offline. You can turn automatic downloads and sharing on or off separately in **Armazenamento e dados → Cache**.
+
+Manga 1.18.0 can still exchange library entries, download sounds directly from their uploader and play private previews. Call playback and sharing cached sounds require 1.19.0 or later.
+
+[Source changes](https://github.com/adrianosilveira13/dTalk/compare/1f2917a88a131660ff7bf085c348097f73914b93...28c0355aef3d217d27db9879d13231f4705bd7f6) · [Voice backgrounds](https://github.com/adrianosilveira13/dTalk/blob/28c0355aef3d217d27db9879d13231f4705bd7f6/docs/windows.md#voice-channel-backgrounds) · [Soundboard](https://github.com/adrianosilveira13/dTalk/blob/28c0355aef3d217d27db9879d13231f4705bd7f6/docs/windows.md#soundboard) · [Protocol](https://github.com/adrianosilveira13/dTalk/blob/28c0355aef3d217d27db9879d13231f4705bd7f6/docs/protocol/sessions.md#optional-soundboard) · [Test results in Portuguese](https://github.com/adrianosilveira13/dTalk/blob/28c0355aef3d217d27db9879d13231f4705bd7f6/docs/pt-BR/validacao.md)
+
 ## [1.18.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.18.0) · 2026-12-18
 
 **Build a sound library with your server.** Join a voice channel and click the waveform next to screen sharing to open the **Soundboard**. Everyone can create categories and add sounds. Only the uploader can delete a sound, even when the server owner edits its name or icon.
