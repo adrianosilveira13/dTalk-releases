@@ -1,26 +1,38 @@
-# Moxim for Windows
+# Manga for Windows
 
-This repository is the distribution channel for **Moxim**, the Windows reference client for [dTalk](https://github.com/adrianosilveira13/dTalk), an experimental peer-to-peer protocol for voice, chat and live screen sharing.
+**Manga**, formerly Moxim, is the Windows reference client for [dTalk](https://github.com/adrianosilveira13/dTalk), an experimental peer-to-peer protocol for voice, chat and screen sharing. This repository distributes the Windows installer and updates.
 
-**[Download the latest release](https://github.com/adrianosilveira13/dTalk-releases/releases/latest)** · [Changelog](CHANGELOG.md) · [Build from source](https://github.com/adrianosilveira13/dTalk#build-the-windows-client) · [Report an issue](https://github.com/adrianosilveira13/dTalk/issues)
+**[Download Manga for Windows 11 x64](https://github.com/adrianosilveira13/dTalk-releases/releases/latest)** · [Changelog](CHANGELOG.md) · [Guia em português](https://github.com/adrianosilveira13/dTalk/blob/main/docs/pt-BR/primeiros-servidores.md) · [Build from source](https://github.com/adrianosilveira13/dTalk#build-the-windows-client) · [Report an issue](https://github.com/adrianosilveira13/dTalk/issues)
 
-## Install Moxim
+## Install Manga
 
-1. Open the latest release. Under **Assets**, choose `Moxim-Setup-X.Y.Z-x64.exe` for Windows 11 x64. The application and guide are in Brazilian Portuguese. An [English walkthrough](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md) is available.
-2. Verify the installer. Close Moxim or Fluxo and its guide, then run the installer. Existing Fluxo users can [upgrade in place](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#upgrading-from-fluxo) on the same Windows account.
-3. Open Moxim. Starting in 1.4.2, the official installation checks GitHub automatically on startup and every six hours when idle. Verified updates install when you exit. A restart requires an explicit request. Change **Atualizações automáticas** under **Início → Atualizações** (Home → Updates).
+1. Under **Assets** in the latest release, choose `Manga-Setup-X.Y.Z-x64.exe`. Older versions of Moxim need the identical file under the `Moxim-Setup-` name. Download and run just one installer.
+2. [Verify the download](#verify-a-download). Close Manga, Moxim or Fluxo and the guide. Run the installer on the same Windows account to [upgrade in place](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#upgrading-from-moxim-or-fluxo). Keep the existing profile folder.
+3. Open **Manga** in the Start menu. The app and its guide are in Brazilian Portuguese. An [English walkthrough](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md) is available.
 
-**Upgrading to 1.9.0.** For a manual check, open **Início → Atualizações → Verificar e baixar**. Once the download finishes, close the local guide. On 1.6.0, 1.7.0 and 1.8.0, **Reiniciar e atualizar** ends the call and broadcast, installs the update and reopens Moxim. If you are on 1.4.0, 1.4.2 or 1.5.0, leave the call first for an immediate restart. To keep talking, choose **Atualizar ao sair** and exit normally when you are ready.
+**Upgrading from Moxim to 1.10.0.** Open **Início → Atualizações → Verificar e baixar**. Once the download finishes, close the local guide. On versions 1.6.0 through 1.9.0, **Reiniciar e atualizar** ends your call and screen share, installs the update and opens Manga. On 1.4.0, 1.4.2 and 1.5.0, leave the call first for an immediate restart. Choose **Atualizar ao sair** to finish your call before installing.
 
-The first installation and upgrades from earlier builds without the public key require a manual download. The application checks the signed `windows-x64.json` manifest itself. The ZIP that starts with `FFmpeg-` contains the corresponding FFmpeg sources and build instructions. You only need the installer to run Moxim.
+Starting with 1.4.2, new installations check GitHub automatically at startup and every six hours when idle. Verified updates install when you exit. Change **Atualizações automáticas** under **Início → Atualizações**. Portable copies and builds without the public key require manual installation.
 
-GitHub's automatic source archives contain this distribution repository. The [dTalk source repository](https://github.com/adrianosilveira13/dTalk) contains the protocol, libraries, examples and reference client together. Each release links to the exact revision used for that installer.
+The application verifies the signed `windows-x64.json` manifest. The ZIP beginning with `FFmpeg-` contains the corresponding FFmpeg sources and build instructions. GitHub's automatic archives contain the distribution repository. Each release links to the exact revision of the [client and protocol](https://github.com/adrianosilveira13/dTalk).
+
+## Choose a screen
+
+Several people can share at once. Update everyone to 1.10.0 or later for the full experience. Joining voice leaves all remote screens off. Choose **Assistir** on an **Ao vivo** card below the video to [watch a screen and hear its game audio](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#choose-a-screen). Select a different card to switch. You can share while watching another person.
+
+![Five people and two live screens in a call](https://raw.githubusercontent.com/adrianosilveira13/dTalk/main/docs/pt-BR/guide/telas.png)
+
+Open **Painel P2P → Contribuição** to check forwarding. On hybrid and community servers, the default for profiles without a saved choice is **Enquanto assisto**. This forwards only the screen you choose while you watch. Existing settings, including **Nunca**, stay in effect. Isolated servers never use volunteers.
+
+## Move server data
+
+Open **Configurações → Armazenamento e dados → Escolher pasta**. Choose a location, then select **Mover agora**. Manga verifies the copy before switching to the new folder. The [protected files](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#storage-and-privacy) remain tied to your Windows account.
 
 ## Notification sounds
 
 Open **Configurações → Sons e avisos** to [preview or mute the eight sounds](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#notification-sounds). The notification volume starts at 50% and is independent of your call volume. You can set a default at Home and choose different settings in each server.
 
-You hear a different sound when you join a channel than when someone joins you. Only you hear your own microphone changes and incoming private messages. Everyone in the call hears broadcasts start and end. Moxim plays the built-in recordings on your PC.
+You hear a different sound when you join a channel than when someone joins you. Only you hear your own microphone changes and incoming private messages. Everyone in the call hears broadcasts start and end. Manga plays the built-in recordings on your PC.
 
 ## Quick audio controls
 
@@ -49,7 +61,7 @@ The installer includes the model. Processing runs on your PC. Other voices, incl
 Use the SHA-256 digest in the release to check whether a downloaded file arrived intact. In PowerShell, replace the example file name with the one you downloaded.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Moxim-Setup-X.Y.Z-x64.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Manga-Setup-X.Y.Z-x64.exe
 ```
 
 If the digest differs, discard the file. A checksum alone cannot establish who published a build. Follow the signature verification steps in the release notes. The application uses the Ed25519 signature in `windows-x64.json` to verify the expected product, version, size and SHA-256 digest before installing an update. See [how updates are verified](https://github.com/adrianosilveira13/dTalk/blob/main/docs/updates.md#how-an-update-is-verified).

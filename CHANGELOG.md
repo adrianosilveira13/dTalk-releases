@@ -1,4 +1,14 @@
-# Moxim for Windows changelog
+# Manga for Windows changelog
+
+## [1.10.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.10.0) · 2026-12-17
+
+- **Moxim is now Manga.** Look for the mango icon on the taskbar, in the system tray and in the Start menu. The installer upgrades the existing application in place and reuses your profile, servers, invitations, history and settings.
+- **Share and watch at the same time.** Several people can share their screens in one voice channel. Each live screen has a separate **Ao vivo** card next to its publisher. Scroll below the video with the mouse wheel or use the arrows, **Home** and **End**.
+- **Choose what you receive.** Join for voice only. Choose **Assistir** to receive one screen and its game audio. Switch screens or select **Parar de assistir** without leaving voice. If the selected screen ends, the call stays open and waits for your next choice.
+- **Control forwarding.** On hybrid and community servers, profiles without a saved choice start with **Enquanto assisto**. This forwards only the selected screen while you watch it. Existing preferences, including **Nunca**, are preserved. Isolated servers do not use volunteer forwarding.
+- **Move your server files.** In **Configurações → Armazenamento e dados**, choose **Escolher pasta** and confirm with **Mover agora**. Manga verifies the copy before switching folders. **Voltar ao padrão** moves the files back.
+
+[Source changes](https://github.com/adrianosilveira13/dTalk/compare/d2d6a6f234e6381b3b22abd87635c79620bce342...8fccfe4e75b2821c6587ef9b8803ccdb817a1237) · [Choosing a screen](https://github.com/adrianosilveira13/dTalk/blob/8fccfe4e75b2821c6587ef9b8803ccdb817a1237/docs/windows.md#choose-a-screen) · [Update behavior](https://github.com/adrianosilveira13/dTalk/blob/8fccfe4e75b2821c6587ef9b8803ccdb817a1237/docs/updates.md)
 
 ## [1.9.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.9.0) · 2026-12-17
 
