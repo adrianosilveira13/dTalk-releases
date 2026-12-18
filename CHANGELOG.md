@@ -1,5 +1,14 @@
 # Manga for Windows changelog
 
+## [1.13.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.13.0) · 2026-12-18
+
+- **One upload limit per PC.** Open **Configurações → Rede e contribuição → Upload total para repasse**. Manga can use up to **50%** of estimated available upload to forward other people's video across all your servers. With 40 Mbps available, a 50% setting allows 20 Mbps.
+- **Choose your own limit.** Use the minus and plus buttons to adjust the percentage in five-point steps. At 75%, the same connection allows 30 Mbps. Choose **Sem limite** to remove the PC's speed ceiling or **Usar 50%** to return to the default. Manga remembers the choice on this PC.
+- **Voice takes priority.** When the call slows down or packets get lost, Manga reduces or pauses forwarding. The broadcaster can serve viewers directly. As the connection recovers, the volunteer resumes gradually during the same call. This protection also works with **Sem limite** and while Manga is in the tray.
+- **Your previous choices stay in effect.** Existing per-server limits still apply. Select **Seguir o PC** above a saved Mbps value to remove that extra limit. The separate data allowance starts at 1 GiB per session. **Nunca** prevents forwarding and isolated rooms never use volunteers.
+
+[Source changes](https://github.com/adrianosilveira13/dTalk/compare/271efb6adba3de3c41ca033e7c7ed85659ed6bc5...262dd108d7b52c6284b05ccc88ba13bfd7dd6a8d) · [Network settings](https://github.com/adrianosilveira13/dTalk/blob/262dd108d7b52c6284b05ccc88ba13bfd7dd6a8d/docs/windows.md#personal-network-settings) · [Connection check and privacy](https://github.com/adrianosilveira13/dTalk/blob/262dd108d7b52c6284b05ccc88ba13bfd7dd6a8d/docs/windows.md#connection-check) · [Update behavior](https://github.com/adrianosilveira13/dTalk/blob/262dd108d7b52c6284b05ccc88ba13bfd7dd6a8d/docs/updates.md)
+
 ## [1.12.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.12.0) · 2026-12-18
 
 - **Live previews.** Open **Transmitir tela** to compare windows or monitors. Search by application or window title and check the icon and selection summary before you start. The preview fills its card with a centered crop. The stream includes the entire source.

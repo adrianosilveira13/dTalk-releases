@@ -10,7 +10,7 @@
 2. [Verify the download](#verify-a-download). Quit Manga, Moxim or Fluxo and close the guide. From 1.12.0 onward, right-click the tray icon and choose **Sair do Manga**. Run the installer on the same Windows account to [upgrade in place](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#upgrading-from-moxim-or-fluxo). Keep the existing profile folder.
 3. Open **Manga** in the Start menu. The app and its guide are in Brazilian Portuguese. An [English walkthrough](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md) is available.
 
-To upgrade to **Manga 1.12.0**, open **Início → Atualizações → Verificar e baixar**. Once the download finishes, close the local guide. From version 1.6.0 onward, **Reiniciar e atualizar** ends your call and screen share, installs the update and opens Manga. On 1.4.0, 1.4.2 and 1.5.0, leave the call first for an immediate restart. Choose **Atualizar ao sair** to finish your call before installing.
+To upgrade to **Manga 1.13.0**, open **Início → Atualizações → Verificar e baixar**. Once the download finishes, close the local guide. From version 1.6.0 onward, **Reiniciar e atualizar** ends your call and screen share, installs the update and opens Manga. On 1.4.0, 1.4.2 and 1.5.0, leave the call first for an immediate restart. Choose **Atualizar ao sair** to finish your call before installing.
 
 Starting with 1.4.2, new installations check GitHub automatically at startup and every six hours when idle. Verified updates install when you exit. Change **Atualizações automáticas** under **Início → Atualizações**. Portable copies and builds without the public key require manual installation.
 
@@ -36,7 +36,11 @@ The row centers people and shared screens under the video. Use the arrows, mouse
 
 **Início → Testar conexão** shows [estimates of network quality](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#connection-check). At launch, Manga reads Windows network estimates locally. Eligible Internet-enabled profiles on unmetered connections can also test against [Cloudflare](https://github.com/cloudflare/speedtest). The provider sees your public IP. Each run uses up to 4 MiB of test data plus protocol overhead. The test sends no chat, screen or audio data. Turn off **Testar a internet ao abrir o Manga** to skip automatic Internet tests. Isolated servers use only the local check.
 
-In a server, use **Configurações → Rede e contribuição** to change your [forwarding preferences](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#personal-network-settings) on this PC. On hybrid and community servers, **Enquanto assisto** forwards only the screen you are watching. New profiles start at 20 Mbps and 1 GiB per session. Your previous choices, including **Nunca**, stay in effect. Isolated servers never use volunteers. Local metrics are optional and disabled by default.
+Open **Configurações → Rede e contribuição** from Home or a participating server to choose [how much upload to share](https://github.com/adrianosilveira13/dTalk/blob/262dd108d7b52c6284b05ccc88ba13bfd7dd6a8d/docs/windows.md#personal-network-settings). The limit covers copies of other people's video across all servers on this PC. At the default **50%**, 40 Mbps of estimated available upload gives you a 20 Mbps ceiling. Adjust the percentage or select **Sem limite** to remove that speed ceiling. Manga can reduce or pause forwarding to protect the call and resume gradually as conditions improve.
+
+![Manga network preferences with 50% selected and a 20 Mbps ceiling on a simulated 40 Mbps connection](https://raw.githubusercontent.com/adrianosilveira13/dTalk/262dd108d7b52c6284b05ccc88ba13bfd7dd6a8d/docs/pt-BR/guide/contribuicao.png)
+
+Existing limits and choices stay in effect. Select **Seguir o PC** above the Mbps field to remove a per-server limit. The separate data allowance starts at 1 GiB per session. **Enquanto assisto** forwards only the screen you are watching. **Nunca** opts out. Isolated servers never use volunteers. Local metrics are optional and disabled by default.
 
 Only the owner can use **Painel P2P**. Press **Ctrl + Shift + P** to open that panel as the owner or **Minha rede** as a participant.
 
