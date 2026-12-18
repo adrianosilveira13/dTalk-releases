@@ -10,7 +10,7 @@
 2. [Verify the download](#verify-a-download). Quit Manga, Moxim or Fluxo and close the guide. From 1.12.0 onward, right-click the tray icon and choose **Sair do Manga**. Run the installer on the same Windows account to [upgrade in place](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#upgrading-from-moxim-or-fluxo). Keep the existing profile folder.
 3. Open **Manga** in the Start menu. The app and its guide are in Brazilian Portuguese. An [English walkthrough](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md) is available.
 
-To upgrade to **Manga 1.14.0**, open **Início → Atualizações → Verificar e baixar**. Once the download finishes, close the local guide. From version 1.6.0 onward, **Reiniciar e atualizar** ends your call and screen share, installs the update and opens Manga. On 1.4.0, 1.4.2 and 1.5.0, leave the call first for an immediate restart. Choose **Atualizar ao sair** to finish your call before installing.
+To upgrade to **Manga 1.15.0**, open **Início → Atualizações → Verificar e baixar**. Once the download finishes, close the local guide. From version 1.6.0 onward, **Reiniciar e atualizar** ends your call and screen share, installs the update and opens Manga. On 1.4.0, 1.4.2 and 1.5.0, leave the call first for an immediate restart. Choose **Atualizar ao sair** to finish your call before installing.
 
 Starting with 1.4.2, new installations check GitHub automatically at startup and every six hours when idle. Verified updates install when you exit. Change **Atualizações automáticas** under **Início → Atualizações**. Portable copies and builds without the public key require manual installation.
 
@@ -20,11 +20,17 @@ The application verifies the signed `windows-x64.json` manifest. The ZIP beginni
 
 **X** and **Alt + F4** put Manga in the Windows notification area. Calls and streams continue, and the microphone keeps its current state. Click the tray icon or launch Manga again to return. To exit completely and install a scheduled update, right-click the icon and choose **Sair do Manga**.
 
+## See who is in the server
+
+**Membros** shows everyone you have permission to see, including people who are offline. **Online** means connected and active. Five minutes without input in Windows changes the label to **Ausente**. Activity in any app clears it, even with Manga in the tray. Disconnecting changes it to **Offline**. Manga sends the status without keyboard or pointer details.
+
+Manga 1.14.0 and 1.15.0 can join the same server. Update the owner to 1.15.0 to receive the names of people who were already offline when you joined. Without that connection, Manga shows the last known list. Older clients appear online while connected. Private chats still require both people to be connected.
+
 ## Send a private message
 
-Click an online member under **Membros** to [open a private chat](https://github.com/adrianosilveira13/dTalk/blob/a19f1efe1391a27df52eb40e7be9ffd2b9ae5341/docs/windows.md#channels-and-members) while you stay in the call. Press **Ctrl + K** for an unread or recent conversation in this server and **Esc** to return to the channel. Right-click a name to view the profile or adjust that person's volume.
+Click a connected member under **Membros** to [open a private chat](https://github.com/adrianosilveira13/dTalk/blob/0f680fb454e067163c39f38c6da91c30cb11385d/docs/windows.md#channels-and-members) while you stay in the call. Press **Ctrl + K** for an unread or recent conversation in this server and **Esc** to return to the channel. Right-click a name to view the profile or adjust that person's volume.
 
-![A private conversation with Caio, an unread message from Nina and an active voice call in Equipe Norte](https://raw.githubusercontent.com/adrianosilveira13/dTalk/a19f1efe1391a27df52eb40e7be9ffd2b9ae5341/docs/pt-BR/guide/conversa.png)
+![A private conversation with Caio, an unread message from Nina and an active voice call in Equipe Norte](https://raw.githubusercontent.com/adrianosilveira13/dTalk/0f680fb454e067163c39f38c6da91c30cb11385d/docs/pt-BR/guide/conversa.png)
 
 Both people must be connected to the same server. Manga keeps private messages and drafts in memory and clears them when either person disconnects.
 
@@ -46,9 +52,9 @@ The row centers people and shared screens under the video. Use the arrows, mouse
 
 **Início → Testar conexão** shows [estimates of network quality](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#connection-check). At launch, Manga reads Windows network estimates locally. Eligible Internet-enabled profiles on unmetered connections can also test against [Cloudflare](https://github.com/cloudflare/speedtest). The provider sees your public IP. Each run uses up to 4 MiB of test data plus protocol overhead. The test sends no chat, screen or audio data. Turn off **Testar a internet ao abrir o Manga** to skip automatic Internet tests. Isolated servers use only the local check.
 
-Open **Configurações → Rede e contribuição → Repasse de vídeo** from Home or a server that allows forwarding. [Upload total do PC](https://github.com/adrianosilveira13/dTalk/blob/a19f1efe1391a27df52eb40e7be9ffd2b9ae5341/docs/windows.md#personal-network-settings) limits how fast your PC forwards other people's video across all servers. At the default **50%**, 40 Mbps of estimated available upload gives you a 20 Mbps ceiling. Manga can reduce or pause forwarding to protect the call and resume gradually as conditions improve.
+Open **Configurações → Rede e contribuição → Repasse de vídeo** from Home or a server that allows forwarding. [Upload total do PC](https://github.com/adrianosilveira13/dTalk/blob/0f680fb454e067163c39f38c6da91c30cb11385d/docs/windows.md#personal-network-settings) limits how fast your PC forwards other people's video across all servers. At the default **50%**, 40 Mbps of estimated available upload gives you a 20 Mbps ceiling. Manga can reduce or pause forwarding to protect the call and resume gradually as conditions improve.
 
-![Video forwarding settings with separate controls for PC upload, server speed and session data](https://raw.githubusercontent.com/adrianosilveira13/dTalk/a19f1efe1391a27df52eb40e7be9ffd2b9ae5341/docs/pt-BR/guide/contribuicao.png)
+![Video forwarding settings with separate controls for PC upload, server speed and session data](https://raw.githubusercontent.com/adrianosilveira13/dTalk/0f680fb454e067163c39f38c6da91c30cb11385d/docs/pt-BR/guide/contribuicao.png)
 
 **Cota por sessão** controls how much data you forward in one server during a session. New memberships start with **Sem limite** unless you saved a different default at Home. Existing quotas stay in effect. Choosing **Sem limite** on the quota row keeps the usage counter running and preserves both speed limits. Select **Seguir o PC** beside the Mbps field to remove the extra server speed limit.
 
@@ -56,9 +62,25 @@ Open **Configurações → Rede e contribuição → Repasse de vídeo** from Ho
 
 Only the owner can use **Painel P2P**. Press **Ctrl + Shift + P** to open that panel as the owner or **Minha rede** as a participant.
 
+## Choose a profile photo
+
+Open **Configurações → Meu perfil → Adicionar foto**. Choose a PNG or JPEG of up to 16 MiB and 25 megapixels. Manga takes a square crop and keeps the original file untouched. **Trocar foto** replaces it. The trash icon restores your standard avatar. A server follows the Home photo until you change it there. Select the curved arrow in the server to use your Home photo again.
+
+![Profile photo, replacement and removal controls and the standard avatars](https://raw.githubusercontent.com/adrianosilveira13/dTalk/0f680fb454e067163c39f38c6da91c30cb11385d/docs/pt-BR/guide/configuracoes.png)
+
+[Custom photos](https://github.com/adrianosilveira13/dTalk/blob/0f680fb454e067163c39f38c6da91c30cb11385d/docs/windows.md#local-profile-photos) stay on this PC in 1.15.0. Other people see your display name and standard avatar. That avatar also appears when the local image is unavailable.
+
+## Manage storage
+
+Open **Configurações → Armazenamento e dados → Cache**. Adjust the **256 MiB** limit and the **30 days** since last use. **Limpar cache → Confirmar limpeza** clears temporary copies while preserving the photos you chose, your identities, access and history. Manga can regenerate a thumbnail the next time it opens a profile.
+
+![Storage use, size limit, retention and cache cleanup](https://raw.githubusercontent.com/adrianosilveira13/dTalk/0f680fb454e067163c39f38c6da91c30cb11385d/docs/pt-BR/guide/cache.png)
+
+**Por servidor** shows image, sound and other file sizes per server. Each server has a [separate protected index](https://github.com/adrianosilveira13/dTalk/blob/0f680fb454e067163c39f38c6da91c30cb11385d/docs/windows.md#storage-and-privacy). Multiple memberships can reference one encrypted object. The total counts each file once.
+
 ## Move server data
 
-Open **Configurações → Armazenamento e dados → Escolher pasta**. Choose a location, then select **Mover agora**. Manga verifies the copy before switching to the new folder. The [protected files](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#storage-and-privacy) remain tied to your Windows account.
+Open **Configurações → Armazenamento e dados → Pasta → Escolher pasta**. Choose a location, then select **Mover agora**. Manga verifies the copy before switching to the new folder. The [protected files](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#storage-and-privacy) remain tied to your Windows account.
 
 ## Notification sounds
 

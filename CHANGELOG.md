@@ -1,5 +1,17 @@
 # Manga for Windows changelog
 
+## [1.15.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.15.0) · 2026-12-18
+
+- **All server members.** The count under **Membros** includes offline members. A returning device keeps one entry. A channel invitation only reveals people with access to that channel. Speaker controls remain in voice channels.
+- **Away status.** After five minutes of inactivity in Windows, Manga shows **Ausente**. Using any application brings you back online, even while Manga is in the tray. Disconnecting changes the status to **Offline**.
+- **Local profile photos.** Open **Meu perfil → Adicionar foto** and choose a PNG or JPEG. Choose one photo at Home or override it in a server. Replace it with **Trocar foto** or use the trash button to return to the standard avatar. Photos stay on this PC in 1.15.0. Other participants still see your standard avatar.
+- **Storage controls.** Open **Armazenamento e dados → Cache**. The defaults are **256 MiB** and **30 days** since last use. Change both limits or clear temporary copies without losing selected photos, invitations, server access or chat history.
+- **Space per server.** **Por servidor** breaks down images, sounds and other files. Identical files count once on disk. Separate protected indexes control which files each server can use. Moving the server folder also moves the photos and cache.
+
+Manga 1.14.0 and 1.15.0 can join the same server. Update the owner to 1.15.0 to receive the names of people who were already offline when you joined. Without that connection, Manga shows the last known list. Older clients appear online while connected. Private chats still require both people to be connected.
+
+[Source changes](https://github.com/adrianosilveira13/dTalk/compare/a19f1efe1391a27df52eb40e7be9ffd2b9ae5341...0f680fb454e067163c39f38c6da91c30cb11385d) · [Members](https://github.com/adrianosilveira13/dTalk/blob/0f680fb454e067163c39f38c6da91c30cb11385d/docs/windows.md#channels-and-members) · [Photos](https://github.com/adrianosilveira13/dTalk/blob/0f680fb454e067163c39f38c6da91c30cb11385d/docs/windows.md#local-profile-photos) · [Storage](https://github.com/adrianosilveira13/dTalk/blob/0f680fb454e067163c39f38c6da91c30cb11385d/docs/windows.md#storage-and-privacy) · [Guia em português](https://github.com/adrianosilveira13/dTalk/blob/0f680fb454e067163c39f38c6da91c30cb11385d/docs/pt-BR/primeiros-servidores.md)
+
 ## [1.14.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.14.0) · 2026-12-18
 
 - **Private chats inside each server.** Click an online member to send a private message while you stay in the call. Press **Ctrl + K** to open an unread or recent chat in this server and **Esc** to return to the channel.
