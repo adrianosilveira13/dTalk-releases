@@ -1,5 +1,18 @@
 # Manga for Windows changelog
 
+## [1.17.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.17.0) · 2026-12-18
+
+**Your microphone now turns on by default when you join a voice call.** Opening a server or reading chat alone does not start microphone capture. If you mute yourself and return to the same call, you stay muted.
+
+- **Microphone on entry.** Look for **Microfone ligado** in green or **Microfone silenciado** in red next to the participant count. Click the indicator or press **Ctrl + Shift + M** to toggle the microphone. Click **Entrada em 0%** to adjust a silent input. Push-to-talk, deafening and a private mic test still prevent automatic capture. If the input fails, Manga mutes the microphone and shows how to try again.
+- **Call sounds.** Manga refreshes five sound files for joining, leaving and switching the microphone on or off. Both entry alerts use the same recording, with separate switches. Joining with the mic on plays just the entry alert.
+- **Offline profile photos.** An authorized member can supply a verified thumbnail while its author is offline. Manga checks all three memberships, shared channel access, the original signature, the revision and the image digest. If no copy is available, the standard avatar appears until a source returns. Older revisions cannot replace a newer signed change or removal.
+- **Cache controls.** Under **Armazenamento e dados**, **Baixar fotos de perfil** controls automatic downloads and **Compartilhar fotos em cache** controls whether this PC supplies copies to other authorized members of the same server. Both start enabled. **Meu perfil → Compartilhar foto** still controls your own picture.
+
+Manga 1.16.0 and 1.17.0 can exchange voice, messages and direct profile photos. Both the helper and the recipient need 1.17.0 or later for cache exchange. Each person needs to update their own client for the new microphone default.
+
+[Source changes](https://github.com/adrianosilveira13/dTalk/compare/2fec30f0f753c4244cada363187af6a60600d541...03c1d0f552e5ecb335ada5498a6b0c4b47b4af46) · [Voice and audio](https://github.com/adrianosilveira13/dTalk/blob/03c1d0f552e5ecb335ada5498a6b0c4b47b4af46/docs/windows.md#quick-audio-controls) · [Profile photos](https://github.com/adrianosilveira13/dTalk/blob/03c1d0f552e5ecb335ada5498a6b0c4b47b4af46/docs/windows.md#profile-photos) · [Cache exchange](https://github.com/adrianosilveira13/dTalk/blob/03c1d0f552e5ecb335ada5498a6b0c4b47b4af46/docs/protocol/sessions.md#optional-profile-photo-cache-exchange)
+
 ## [1.16.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.16.0) · 2026-12-18
 
 - **Wind from one person.** Right-click their name under **Membros** and turn on **Reduzir vento**. Only their voice changes on your PC. The filter works with older senders and resets when the person disconnects.
