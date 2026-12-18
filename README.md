@@ -10,7 +10,7 @@
 2. [Verify the download](#verify-a-download). Quit Manga, Moxim or Fluxo and close the guide. From 1.12.0 onward, right-click the tray icon and choose **Sair do Manga**. Run the installer on the same Windows account to [upgrade in place](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#upgrading-from-moxim-or-fluxo). Keep the existing profile folder.
 3. Open **Manga** in the Start menu. The app and its guide are in Brazilian Portuguese. An [English walkthrough](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md) is available.
 
-To upgrade to **Manga 1.13.0**, open **Início → Atualizações → Verificar e baixar**. Once the download finishes, close the local guide. From version 1.6.0 onward, **Reiniciar e atualizar** ends your call and screen share, installs the update and opens Manga. On 1.4.0, 1.4.2 and 1.5.0, leave the call first for an immediate restart. Choose **Atualizar ao sair** to finish your call before installing.
+To upgrade to **Manga 1.14.0**, open **Início → Atualizações → Verificar e baixar**. Once the download finishes, close the local guide. From version 1.6.0 onward, **Reiniciar e atualizar** ends your call and screen share, installs the update and opens Manga. On 1.4.0, 1.4.2 and 1.5.0, leave the call first for an immediate restart. Choose **Atualizar ao sair** to finish your call before installing.
 
 Starting with 1.4.2, new installations check GitHub automatically at startup and every six hours when idle. Verified updates install when you exit. Change **Atualizações automáticas** under **Início → Atualizações**. Portable copies and builds without the public key require manual installation.
 
@@ -19,6 +19,16 @@ The application verifies the signed `windows-x64.json` manifest. The ZIP beginni
 ## Leave Manga running
 
 **X** and **Alt + F4** put Manga in the Windows notification area. Calls and streams continue, and the microphone keeps its current state. Click the tray icon or launch Manga again to return. To exit completely and install a scheduled update, right-click the icon and choose **Sair do Manga**.
+
+## Send a private message
+
+Click an online member under **Membros** to [open a private chat](https://github.com/adrianosilveira13/dTalk/blob/a19f1efe1391a27df52eb40e7be9ffd2b9ae5341/docs/windows.md#channels-and-members) while you stay in the call. Press **Ctrl + K** for an unread or recent conversation in this server and **Esc** to return to the channel. Right-click a name to view the profile or adjust that person's volume.
+
+![A private conversation with Caio, an unread message from Nina and an active voice call in Equipe Norte](https://raw.githubusercontent.com/adrianosilveira13/dTalk/a19f1efe1391a27df52eb40e7be9ffd2b9ae5341/docs/pt-BR/guide/conversa.png)
+
+Both people must be connected to the same server. Manga keeps private messages and drafts in memory and clears them when either person disconnects.
+
+Drag the divider between channels and members to resize the two lists, or focus it and use the up and down arrows. Double-click to give both lists equal space. Manga remembers the split separately for each server on this PC.
 
 ## Choose a screen
 
@@ -36,11 +46,13 @@ The row centers people and shared screens under the video. Use the arrows, mouse
 
 **Início → Testar conexão** shows [estimates of network quality](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#connection-check). At launch, Manga reads Windows network estimates locally. Eligible Internet-enabled profiles on unmetered connections can also test against [Cloudflare](https://github.com/cloudflare/speedtest). The provider sees your public IP. Each run uses up to 4 MiB of test data plus protocol overhead. The test sends no chat, screen or audio data. Turn off **Testar a internet ao abrir o Manga** to skip automatic Internet tests. Isolated servers use only the local check.
 
-Open **Configurações → Rede e contribuição** from Home or a participating server to choose [how much upload to share](https://github.com/adrianosilveira13/dTalk/blob/262dd108d7b52c6284b05ccc88ba13bfd7dd6a8d/docs/windows.md#personal-network-settings). The limit covers copies of other people's video across all servers on this PC. At the default **50%**, 40 Mbps of estimated available upload gives you a 20 Mbps ceiling. Adjust the percentage or select **Sem limite** to remove that speed ceiling. Manga can reduce or pause forwarding to protect the call and resume gradually as conditions improve.
+Open **Configurações → Rede e contribuição → Repasse de vídeo** from Home or a server that allows forwarding. [Upload total do PC](https://github.com/adrianosilveira13/dTalk/blob/a19f1efe1391a27df52eb40e7be9ffd2b9ae5341/docs/windows.md#personal-network-settings) limits how fast your PC forwards other people's video across all servers. At the default **50%**, 40 Mbps of estimated available upload gives you a 20 Mbps ceiling. Manga can reduce or pause forwarding to protect the call and resume gradually as conditions improve.
 
-![Manga network preferences with 50% selected and a 20 Mbps ceiling on a simulated 40 Mbps connection](https://raw.githubusercontent.com/adrianosilveira13/dTalk/262dd108d7b52c6284b05ccc88ba13bfd7dd6a8d/docs/pt-BR/guide/contribuicao.png)
+![Video forwarding settings with separate controls for PC upload, server speed and session data](https://raw.githubusercontent.com/adrianosilveira13/dTalk/a19f1efe1391a27df52eb40e7be9ffd2b9ae5341/docs/pt-BR/guide/contribuicao.png)
 
-Existing limits and choices stay in effect. Select **Seguir o PC** above the Mbps field to remove a per-server limit. The separate data allowance starts at 1 GiB per session. **Enquanto assisto** forwards only the screen you are watching. **Nunca** opts out. Isolated servers never use volunteers. Local metrics are optional and disabled by default.
+**Cota por sessão** controls how much data you forward in one server during a session. New memberships start with **Sem limite** unless you saved a different default at Home. Existing quotas stay in effect. Choosing **Sem limite** on the quota row keeps the usage counter running and preserves both speed limits. Select **Seguir o PC** beside the Mbps field to remove the extra server speed limit.
+
+**Enquanto assisto** forwards only the screen you are watching. **Nunca** opts out. Isolated servers never use volunteers. To review or record local metrics, choose **Métricas e conexão**. In isolated servers these controls appear directly under **Rede e contribuição**. Recording is off by default.
 
 Only the owner can use **Painel P2P**. Press **Ctrl + Shift + P** to open that panel as the owner or **Minha rede** as a participant.
 
@@ -56,7 +68,7 @@ You hear a different sound when you join a channel than when someone joins you. 
 
 ## Quick audio controls
 
-Use the [arrows beside the microphone and headphones](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#quick-audio-controls) in the call controls or the profile bar. Right-clicking either icon opens its menu too.
+Right-click the microphone or headphones next to your profile to open the [audio menus](https://github.com/adrianosilveira13/dTalk/blob/main/docs/windows.md#quick-audio-controls). You can also focus either button and press **Shift + F10**. The central call controls still have arrows beside both icons.
 
 - **Microphone** — Select an input device, switch voice profiles and check the level while speaking.
 - **Headphones** — Choose a playback device and adjust the combined volume of voices and game audio.

@@ -1,5 +1,16 @@
 # Manga for Windows changelog
 
+## [1.14.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.14.0) · 2026-12-18
+
+- **Private chats inside each server.** Click an online member to send a private message while you stay in the call. Press **Ctrl + K** to open an unread or recent chat in this server and **Esc** to return to the channel.
+- **A resizable sidebar.** Drag the divider between channels and members, or focus it and use the up and down arrows. Double-click to give both lists equal space. Each list scrolls independently. Manga remembers the split for each server on this PC.
+- **Unread messages.** When a name scrolls out of view, click the unread badge beside **Membros** to open the conversation. Right-click a name to view the profile or adjust that person's volume.
+- **Quick audio controls.** Right-click the microphone or headphones beside your profile, or focus either button and press **Shift + F10**. The central call controls keep their arrows.
+- **Redesigned settings.** Settings pages follow the Windows animation preference. Under **Rede e contribuição**, open **Repasse de vídeo** to set forwarding limits or **Métricas e conexão** for diagnostics. Isolated servers show diagnostics directly.
+- **Optional session quota.** New memberships start with **Sem limite** under **Cota por sessão** unless you saved a different default at Home. Existing quotas stay in effect. Removing a quota preserves the PC and server speed limits and keeps the usage counter running.
+
+[Source changes](https://github.com/adrianosilveira13/dTalk/compare/262dd108d7b52c6284b05ccc88ba13bfd7dd6a8d...a19f1efe1391a27df52eb40e7be9ffd2b9ae5341) · [Channels and members](https://github.com/adrianosilveira13/dTalk/blob/a19f1efe1391a27df52eb40e7be9ffd2b9ae5341/docs/windows.md#channels-and-members) · [Network settings](https://github.com/adrianosilveira13/dTalk/blob/a19f1efe1391a27df52eb40e7be9ffd2b9ae5341/docs/windows.md#personal-network-settings) · [Audio controls](https://github.com/adrianosilveira13/dTalk/blob/a19f1efe1391a27df52eb40e7be9ffd2b9ae5341/docs/windows.md#quick-audio-controls) · [Update behavior](https://github.com/adrianosilveira13/dTalk/blob/a19f1efe1391a27df52eb40e7be9ffd2b9ae5341/docs/updates.md)
+
 ## [1.13.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.13.0) · 2026-12-18
 
 - **One upload limit per PC.** Open **Configurações → Rede e contribuição → Upload total para repasse**. Manga can use up to **50%** of estimated available upload to forward other people's video across all your servers. With 40 Mbps available, a 50% setting allows 20 Mbps.
