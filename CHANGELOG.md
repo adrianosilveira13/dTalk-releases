@@ -1,4 +1,28 @@
-# Manga for Windows changelog
+# Manga changelog
+
+## [2.2.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v2.2.0) · 2026-12-21
+
+Follow threads, search across conversations, share attachments and send voice messages. Private history stays on each participant’s device with an option to clear it. Private groups have three to ten members. [Source changes](https://github.com/adrianosilveira13/dTalk/compare/v2.1.0...v2.2.0)
+
+## [2.1.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v2.1.0) · 2026-12-20
+
+Switch servers and control call audio from the room. The Mac app adds native controls and in-app updates. Each Soundboard user can pause and resume their most recent sound.
+
+## [2.0.2](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v2.0.2) · 2026-12-20
+
+Windows recognizes update history from earlier signing keys. The first experimental Apple Silicon package is available for macOS 14 or newer.
+
+## [2.0.1](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v2.0.1) · 2026-12-19
+
+Eight palettes apply across the desktop. Server owners can select a photo or symbol. Linux adds signed in-app updates.
+
+## [2.0.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v2.0.0) · 2026-12-19
+
+Manga 2 introduces the new desktop and dTalk Draft 2. Groups moving from 1.x need to upgrade together and replace old invitation codes.
+
+## [1.20.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.20.0) · 2026-12-19
+
+Manga comes to Linux x86-64. Windows 1.19.0 and older require a manual update to start using the new signing key.
 
 ## [1.19.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v1.19.0) · 2026-12-18
 
