@@ -1,5 +1,9 @@
 # Manga changelog
 
+## [2.4.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v2.4.0) · 2026-12-22
+
+Publish folders or multiple files with a title and description, choose what to download, and use the same transfers in private conversations. Verified downloads now seed automatically until stopped. Private groups can deliver pending messages through other members. Reply threads open beside the chat, the emoji and attachment menus stay inside it, and the contact name opens conversation details. [Privacy and review status](https://github.com/adrianosilveira13/dTalk/blob/v2.4.0/docs/protocol/chat.md#limits-and-pending-review)
+
 ## [2.3.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v2.3.0) · 2026-12-22
 
 Each server has a file hub with seed and peer counts, verified transfers, a queue and resumable downloads. You can choose whether to keep seeding a completed file. The Soundboard lets you trim and preview up to 60 seconds of a longer recording before adding it. Playback controls stay on the tiles. [Source changes](https://github.com/adrianosilveira13/dTalk/compare/v2.2.0...v2.3.0)
