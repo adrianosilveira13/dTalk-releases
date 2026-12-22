@@ -2,6 +2,8 @@
 
 ## [2.4.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v2.4.0) · 2026-12-22
 
+This update is available on Windows and Linux. Mac stays on [2.3.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v2.3.0).
+
 Publish folders or multiple files with a title and description, choose what to download, and use the same transfers in private conversations. Verified downloads now seed automatically until stopped. Private groups can deliver pending messages through other members. Reply threads open beside the chat, the emoji and attachment menus stay inside it, and the contact name opens conversation details. [Privacy and review status](https://github.com/adrianosilveira13/dTalk/blob/v2.4.0/docs/protocol/chat.md#limits-and-pending-review)
 
 ## [2.3.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v2.3.0) · 2026-12-22
