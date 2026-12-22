@@ -1,5 +1,9 @@
 # Manga changelog
 
+## [2.3.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v2.3.0) · 2026-12-22
+
+Each server has a file hub with seed and peer counts, verified transfers, a queue and resumable downloads. You can choose whether to keep seeding a completed file. The Soundboard lets you trim and preview up to 60 seconds of a longer recording before adding it. Playback controls stay on the tiles. [Source changes](https://github.com/adrianosilveira13/dTalk/compare/v2.2.0...v2.3.0)
+
 ## [2.2.0](https://github.com/adrianosilveira13/dTalk-releases/releases/tag/v2.2.0) · 2026-12-21
 
 Follow threads, search across conversations, share attachments and send voice messages. Private history stays on each participant’s device with an option to clear it. Private groups have three to ten members. [Source changes](https://github.com/adrianosilveira13/dTalk/compare/v2.1.0...v2.2.0)
